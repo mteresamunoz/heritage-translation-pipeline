@@ -1,0 +1,23 @@
+# Data files — never commit large datasets
+data/
+output/
+*.parquet
+*.jsonl
+
+# Logs — cluster execution logs, not part of the source code
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# HuggingFace / model cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db

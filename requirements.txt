@@ -1,0 +1,4 @@
+polars>=0.20
+vllm>=0.4
+transformers>=4.40
+tiktoken>=0.7
